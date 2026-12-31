@@ -43,7 +43,7 @@ The project combines multiple visual techniques to create an informative and eng
 | Track | Media Production |
 | Main Subject | Microplastics |
 | Production Format | Live-Action Footage & Motion Graphics |
-| Project Status | In Progress |
+| Project Status | Finished |
 | Language | Arabic |
 | Expected Release | 1 - 12 - 2026 |
 
@@ -81,21 +81,22 @@ Meet the team behind the project.
 
 | Name | Role | Profile |
 | --- | --- | --- |
-| Mahmoud Fahmy | Team leader - Editor - Motion graphics - voiceover actor | [LinkedIn](https://www.linkedin.com/in/mahmoudfahmy59/) |
-| Mohamed Osama | Editor - voiceover actor | [LinkedIn] |
-| Mohamed Zakaria | Editor | [LinkedIn] |
-| Farah Khamis | Editor | [LinkedIn] |
-| Esraa Nehad | Editor | [LinkedIn] |
-| Malak Osman | Editor | [LinkedIn] |
+| Mahmoud Fahmy | Team leader - Director - Editor - Videographer - ScriptWriter - Sound Designer | [LinkedIn](https://www.linkedin.com/in/mahmoudfahmy59/) |
+| Mohamed Osama | Deputy Team Leader - Director - Editor - ScriptWriter | [LinkedIn](www.linkedin.com/in/mohamed-osama818) |
+| Mohamed Zakaria | Motion Graphics Designer - Animator | [LinkedIn](https://www.linkedin.com/in/zeko-zakaria-497b48414/) |
+| Farah Khamis | Motion Graphics Designer - Animator | [LinkedIn](https://www.linkedin.com/in/farah-khamees?utm_source=share_via&utm_content=profile&utm_medium=member_android) |
+| Esraa Nehad | Web Designer | [LinkedIn](https://www.linkedin.com/in/esraanehad) |
+| Malak Osman | Reel Creator | [LinkedIn](https://www.linkedin.com/in/malak-osman-49718634a?) |
 
 ## Tools & Technologies
 
 The production workflow may involve the following tools:
 
 - **Adobe Premiere Pro** — Video editing and post-production.
+- **DaVinci Resolve** — Video editing and post-production and coloring.
 - **Adobe After Effects** — Motion graphics, animation, and visual effects.
 - **Adobe photoshop** — graphics and visual assets.
-- **Adobe Audition** — Audio editing and sound cleanup.
+- **Adobe Podcast** — Audio editing and sound cleanup.
 
 ## Acknowledgments
 
